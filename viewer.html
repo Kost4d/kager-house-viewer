@@ -7,9 +7,9 @@
     <meta name="description" content="Explore Hunter House 26, a timber and glass home, in an interactive architectural model." />
     <title>Hunter House 26 — An architectural study</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%232b423c'/%3E%3Cpath d='M8 24L20 12l12 12M12 22v9h16v-9' fill='none' stroke='%23f4f2e9' stroke-width='2'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/viewer-DI2d7rqk.js"></script>
+    <script type="module" crossorigin src="./assets/viewer-oJOkWG_e.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
-    <link rel="stylesheet" crossorigin href="./assets/viewer-ddWyfJvr.css">
+    <link rel="stylesheet" crossorigin href="./assets/viewer-D428OJ8r.css">
   </head>
   <body>
     <main id="viewer" aria-label="Interactive exterior model of Hunter House 26"></main>
@@ -17,10 +17,18 @@
       <div class="identity"><span class="monogram" aria-hidden="true">H<span>26</span></span><div><h1>Hunter House 26</h1><p>Timber · Glass · Light</p></div></div>
       <div class="viewer-header-right"><span class="mode-label"><i></i> <span id="mode-text">Exterior study</span> <span class="stage">01</span></span><a class="back-link" href="./">← Back to the house</a></div>
     </header>
-    <div class="furniture-control" id="furniture-control" hidden><button id="furniture-toggle" type="button" aria-pressed="false" disabled>Dining area · Loading…</button><span id="furniture-status" role="status" aria-live="polite" class="visually-hidden"></span></div>
-    <div class="furniture-control kitchen-control" id="kitchen-control" hidden><button id="kitchen-toggle" type="button" aria-pressed="false" disabled>Kitchen · Loading…</button><span id="kitchen-status" role="status" aria-live="polite" class="visually-hidden"></span></div>
-    <div class="furniture-control ground-floor-control" id="ground-floor-control" hidden><button id="ground-floor-toggle" type="button" aria-pressed="false" disabled>Furnishings &#183; Loading&#8230;</button><span id="ground-floor-status" role="status" aria-live="polite" class="visually-hidden"></span></div>
-    <div class="furniture-control upper-floor-control" id="upper-floor-control" hidden><button id="upper-floor-toggle" type="button" aria-pressed="false" disabled>Upper floor · Load</button><span id="upper-floor-status" role="status" aria-live="polite" class="visually-hidden"></span></div>
+    <aside class="room-controls" aria-label="Room furniture" hidden><details id="room-picker" open>
+      <summary>Explore the rooms <small>Furniture loads on request</small></summary>
+      <div class="room-list">
+        <div class="room-control" id="dining-control"><button id="dining-toggle" type="button" aria-pressed="false" disabled>The Dining Room · Load</button><span id="dining-status" role="status" aria-live="polite" class="visually-hidden"></span></div>
+        <div class="room-control" id="kitchen-control"><button id="kitchen-toggle" type="button" aria-pressed="false" disabled>The Kitchen · Load</button><span id="kitchen-status" role="status" aria-live="polite" class="visually-hidden"></span></div>
+        <div class="room-control" id="fern-control"><button id="fern-toggle" type="button" aria-pressed="false" disabled>Fern Retreat · Load</button><span id="fern-status" role="status" aria-live="polite" class="visually-hidden"></span></div>
+        <div class="room-control" id="forest-control"><button id="forest-toggle" type="button" aria-pressed="false" disabled>Forest Lounge · Load</button><span id="forest-status" role="status" aria-live="polite" class="visually-hidden"></span></div>
+        <div class="room-control" id="pine-control"><button id="pine-toggle" type="button" aria-pressed="false" disabled>Pine Retreat · Load</button><span id="pine-status" role="status" aria-live="polite" class="visually-hidden"></span></div>
+        <div class="room-control" id="cedar-control"><button id="cedar-toggle" type="button" aria-pressed="false" disabled>Cedar Retreat · Load</button><span id="cedar-status" role="status" aria-live="polite" class="visually-hidden"></span></div>
+        <div class="room-control" id="canopy-control"><button id="canopy-toggle" type="button" aria-pressed="false" disabled>Canopy Lounge · Load</button><span id="canopy-status" role="status" aria-live="polite" class="visually-hidden"></span></div>
+      </div>
+    </details></aside>
     <div class="walk-control"><button id="walk-toggle" type="button" aria-pressed="false" disabled>Walk inside &#183; Loading&#8230;</button></div>
     <div id="walk-panel" hidden>
       <p class="walk-instructions">Ground floor <span>&#183;</span> WASD / arrows to move <span>&#183;</span> Drag to look <span>&#183;</span> Doors open nearby</p>
